@@ -1,4 +1,4 @@
-import { CheckCircle2, Calendar, MapPin, Award, ExternalLink } from 'lucide-react';
+import { CheckCircle2, Calendar, MapPin } from 'lucide-react';
 import { eventData } from './data/event';
 import logoImg from './assets/logo.png';
 
@@ -51,7 +51,7 @@ function App() {
           </p>
 
           {/* Event Summary Pills */}
-          <div className="flex flex-wrap items-center justify-center gap-3 mb-8 text-xs font-mono text-foreground/80">
+          <div className="flex flex-wrap items-center justify-center gap-3 text-xs font-mono text-foreground/80">
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface/80 border border-light/10">
               <Calendar className="w-3.5 h-3.5 text-accent" />
               {eventData.date}
@@ -60,26 +60,6 @@ function App() {
               <MapPin className="w-3.5 h-3.5 text-[#ff840c]" />
               CHRIST (Deemed to be University), Kengeri Campus
             </span>
-          </div>
-
-          {/* Feedback / Certificate Reminder */}
-          <div className="p-4 sm:p-5 rounded-xl bg-accent/5 border border-accent/20 max-w-xl mx-auto">
-            <div className="flex items-center justify-center gap-2 text-xs font-mono uppercase tracking-wider text-accent mb-1.5">
-              <Award className="w-4 h-4" />
-              <span>Certificates &amp; Feedback</span>
-            </div>
-            <p className="text-xs sm:text-sm text-muted font-light mb-4">
-              Still need to submit your attendee feedback for your IEEE Certificate of Participation?
-            </p>
-            <a
-              href={eventData.forms.feedback}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-accent to-[#ff840c] text-white text-xs font-medium tracking-wide hover:brightness-110 transition-all shadow-lg"
-            >
-              <span>Open Feedback Form</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
           </div>
         </div>
       </main>
